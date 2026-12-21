@@ -1,0 +1,13 @@
+file,status
+assumption_matrix.csv,PASS
+coverage_by_split.csv,PASS
+coverage_by_step.csv,PASS
+diagnostic_summary.json,PASS
+graph_components_by_split.csv,PASS
+graph_components_by_step.csv,PASS
+input_verification.csv,PASS
+method_protocol_H04.md,PASS
+metric_resolution.csv,PASS
+qc05_summary.csv,PASS
+temporal_block_counts.png,PASS
+temporal_block_summary.csv,PASS

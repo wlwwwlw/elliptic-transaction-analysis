@@ -1,0 +1,270 @@
+{
+  "checks": {
+    "all_expected_outputs": "PASS",
+    "analytical_dataset_structure": "PASS",
+    "direct_pair_count_verification": "PASS",
+    "effect_decomposition": "PASS",
+    "feature_diagnostics": "PASS",
+    "hypothesis_record": "PASS",
+    "input_integrity": "PASS",
+    "limitations_preserved": "PASS",
+    "pair_partition": "PASS",
+    "pr8_observation_reproduction": "PASS",
+    "ranking_diagnostics": "PASS",
+    "sensitivity_scenario": "PASS",
+    "train_labeled_scope": "PASS",
+    "within_step_comparison": "PASS"
+  },
+  "created_at_utc": "2026-12-15T03:58:30.028013+00:00",
+  "diagnostic_summary": {
+    "AC06": "NOT_CHECKED",
+    "between_step_pairs": 68674402,
+    "common_top15_features": 13,
+    "formal_hypothesis_test": "NOT_PERFORMED",
+    "hypothesis": "H04",
+    "max_abs_weighted_sensitivity": 0.0414742825553631,
+    "median_abs_weighted_sensitivity": 0.006955383276914029,
+    "n_comparable_steps": 30,
+    "n_consistent_reversals": 9,
+    "n_direction_reversals": 17,
+    "n_features": 165,
+    "n_illicit": 2954,
+    "n_licit": 23951,
+    "n_train_labeled": 26905,
+    "n_within_step_coefficients": 4950,
+    "pair_count_verification": "PASS",
+    "pooled_top15_reported_risk": 13,
+    "pr8_reproduction": "PASS",
+    "pr9_version": "v1.0",
+    "ranking_spearman": 0.9324286057756526,
+    "sensitivity_excluded_steps": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      10,
+      12
+    ],
+    "temporal_composition_distance": 0.44283740893129614,
+    "total_pairs": 70751254,
+    "within_step_pairs": 2076852,
+    "within_step_pairs_pct": 2.9354278300141505,
+    "within_top15_reported_risk": 14
+  },
+  "environment": {
+    "matplotlib": "3.11.2",
+    "matplotlib_backend": "module://matplotlib_inline.backend_inline",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.3"
+  },
+  "inputs": {
+    "evidence\\pr8\\coverage_by_step.csv": {
+      "sha256": "6dd79b66976fd9c91691da2d45e0fb1483d6a7e9d995d56c98a9c7a6a428b0da",
+      "size_bytes": 4164
+    },
+    "evidence\\pr8\\feature_class_comparison.csv": {
+      "sha256": "d66f366d082a0e336c3f992ccd713b37934d84919236bc02f1bf297dc95d1c92",
+      "size_bytes": 41126
+    },
+    "evidence\\pr8\\feature_dictionary_pr8_v1.csv": {
+      "sha256": "e2e55fb304a48ef26f90aa8b1d52ebf8d695e7bd8d66bb7db9d685784ba73dcd",
+      "size_bytes": 50273
+    },
+    "evidence\\pr8\\interpreted_feature_comparison.csv": {
+      "sha256": "067db4d9323bd36462aea9b0d1cba30063f5c4a788103a2b5360c1ff5c8c35f7",
+      "size_bytes": 97528
+    },
+    "evidence\\pr8\\manifest_pr8.json": {
+      "sha256": "2718e7c36ec05b8e10cfcc1fa876b13ae2feeb862cb0f3ba7b5e34e0c2e19550",
+      "size_bytes": 6102
+    },
+    "evidence\\pr8\\replay_report_pr8.json": {
+      "sha256": "bfcf3076ec1a428f489db403e13644790af4f0a30b9857cf1878d686527bdc07",
+      "size_bytes": 7242
+    },
+    "evidence\\pr8\\temporal_risk_summary.csv": {
+      "sha256": "623f230be3bff8baa45ec27bd95d3f44813066234721ac7a826eedb0a3fba307",
+      "size_bytes": 513
+    },
+    "evidence\\pr8\\top15_feature_diagnostics.csv": {
+      "sha256": "558e5692e9d4ea0547086f85f477daaa35838920de84c8fc8445b31b2e8f29cf",
+      "size_bytes": 9363
+    },
+    "outputs\\runs\\run_hw8e_zob\\checks.json": {
+      "sha256": "2a44b662628ebd1a87af8d46f23e8b3ffd3e7a5da0bb868652066756a0881939",
+      "size_bytes": 1513
+    },
+    "outputs\\runs\\run_hw8e_zob\\elliptic_transactions_v1.csv": {
+      "sha256": "717c3a184240150eea867ac615be96d59d847fd4d0c2828b42d725b9e1e65736",
+      "size_bytes": 709326365
+    },
+    "outputs\\runs\\run_hw8e_zob\\manifest.json": {
+      "sha256": "3607d8bed37129c3e41ff99372ec1be186c95d868c36004ccbf2e90416b57162",
+      "size_bytes": 2465
+    },
+    "outputs\\runs\\run_hw8e_zob\\replay_report.json": {
+      "sha256": "85a720c9c86ca273ff401f0a71a1f89783b27256bedaa03512a28853766cd1de",
+      "size_bytes": 523
+    }
+  },
+  "kernel_token": "3977fe1124f64cf2bd116bca5bea88b5",
+  "limitations": {
+    "AC06": "NOT_CHECKED",
+    "QC05": "NOT_CHECKED",
+    "formal_hypothesis_test": "NOT_PERFORMED",
+    "model_training": "NOT_PERFORMED",
+    "scope": "retrospective_train_diagnostics"
+  },
+  "notebook": "Elliptic_Patterns_and_Anomalies_PR9.ipynb",
+  "notebook_cells": 24,
+  "notebook_source_sha256": "ba0abef666ee6bf7db8a5a0dc52913991146cad5fed39067d252c40f756e2aa9",
+  "outputs": {
+    "analysis_scope.csv": {
+      "sha256": "2915783bf303f00707f0076d3d21c46bc607868d8e44d35e5be92d719becb182",
+      "size_bytes": 160
+    },
+    "diagnostic_summary.json": {
+      "sha256": "5f5d88b94f239bdf447128dd926df8d369baf3ae3da2d1c62bfe7f43d050d6f4",
+      "size_bytes": 983
+    },
+    "diagnostics_by_feature_scope.csv": {
+      "sha256": "5de0388c5014b8b42c9acdb751c917132252ad4bb1f8ee03ae1a6b8175cf858f",
+      "size_bytes": 917
+    },
+    "diagnostics_by_temporal_status.csv": {
+      "sha256": "8705c88744eb3c643f425acfeab436eb6496830865613ce03896ee999a35416c",
+      "size_bytes": 1167
+    },
+    "direction_reversals.csv": {
+      "sha256": "cce8261d810c4bceace878b5403c4ba118df4d04991aaaa894317725732c17bb",
+      "size_bytes": 12856
+    },
+    "feature_scope_temporal_comparison.png": {
+      "sha256": "bff350e65a383ef438f5df5da49af75da21877ca7fa19f5e4b0475e3ee487fa0",
+      "size_bytes": 67363
+    },
+    "feature_temporal_diagnostics.csv": {
+      "sha256": "7fc617b4eccc33e20442147a99e0d6a346891cdf4be33c2a2fae85efffce6613",
+      "size_bytes": 117875
+    },
+    "hypothesis_H04_v1_1.md": {
+      "sha256": "369a69ed92226ebd41c53f7addd4c4884570cc3732cd3e3b203b7f41fa854447",
+      "size_bytes": 8082
+    },
+    "input_verification.csv": {
+      "sha256": "d45afc71805dd55df45f03760b3df751b722a25f570426a9530f9a1c5e07ec2a",
+      "size_bytes": 752
+    },
+    "pair_count_verification.csv": {
+      "sha256": "aa6da2acc4620fbfb6effd188d403a20912d0899e4206fdbc65b645f402e5a64",
+      "size_bytes": 399
+    },
+    "pooled_feature_comparison.csv": {
+      "sha256": "7993688a4738f5c9321e037dc06634a41c1206224823c97354e6fb333a851333",
+      "size_bytes": 31753
+    },
+    "pooled_vs_within_effects.png": {
+      "sha256": "c4b4883dd4f3f7188fac85f3bee985af9522fb8d1a8fe91dbc083d8dbcf63983",
+      "size_bytes": 137028
+    },
+    "pr8_reproduction_check.csv": {
+      "sha256": "44e48170348e21026a0a0698958ab22f7419f86cce76dcb1d3ee23f802efde8d",
+      "size_bytes": 11072
+    },
+    "ranking_risk_comparison.csv": {
+      "sha256": "36f82f11827917ecf3faf9aa5ac8adc05781de7df231994d93bf0ce168cf3e58",
+      "size_bytes": 177
+    },
+    "reproduced_top15.csv": {
+      "sha256": "354b1fbe00d83d7a3b3e2a44ddcd10094021033091b73448bc3d517e3f89b827",
+      "size_bytes": 3151
+    },
+    "selected_feature_temporal_effects.png": {
+      "sha256": "6d79da1f87eed28144ae80cb55b94f6f39c8b9b7a1f32f5c964038b95f483bd7",
+      "size_bytes": 286701
+    },
+    "sensitivity_scope.csv": {
+      "sha256": "15be53704ccf5726a8594636ace2f414759d1be7a28ada2c5ce676d1cd5821df",
+      "size_bytes": 168
+    },
+    "small_group_sensitivity.csv": {
+      "sha256": "e8fd33e5410f7d3d9fb78d2404196342c86169ac1a060a760348ad267cb3014e",
+      "size_bytes": 49078
+    },
+    "temporal_class_composition.png": {
+      "sha256": "2bc8b1d79644ca3cb0e4ec88064ecd584acda01de7b42acac931b7fe0ffa720d",
+      "size_bytes": 58179
+    },
+    "temporal_effect_decomposition.csv": {
+      "sha256": "a1fb1503af48978628436d3250807dcbff8f16bf2420bc5eb9e2c6ba75c13f46",
+      "size_bytes": 96959
+    },
+    "train_step_composition.csv": {
+      "sha256": "356638a77f047f53d9862e0dd8456615f1c004b4df958655985615e282ee892b",
+      "size_bytes": 3699
+    },
+    "within_step_feature_comparison.csv": {
+      "sha256": "23526f02a42b93754b9a4874e4b93e4e8c7e83f6d67bda9cffdb488ab7a30545",
+      "size_bytes": 1203759
+    },
+    "within_top15_feature_diagnostics.csv": {
+      "sha256": "7f82b68af2f7352c6b0f651f05db07c4a6cf7e689d30dc559687616e96b97f4b",
+      "size_bytes": 11409
+    }
+  },
+  "parameters": {
+    "additional_weighting": "equal_step_weight",
+    "effect_measure": "rank_biserial",
+    "hypothesis": "H04",
+    "hypothesis_revision": "v1.1",
+    "n_local_features": 93,
+    "n_network_features": 72,
+    "reported_temporal_risk_statuses": [
+      "reported_fixed_reference_leakage",
+      "reported_future_information"
+    ],
+    "reproduction_atol": 5.001e-05,
+    "route": "A",
+    "sensitivity_excluded_steps": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      10,
+      12
+    ],
+    "sign_atol": 1e-12,
+    "small_group_threshold": 20,
+    "specification": "PR6 v1.1",
+    "test_steps": [
+      40,
+      49
+    ],
+    "tie_handling": "average_ranks",
+    "train_steps": [
+      1,
+      30
+    ],
+    "unknown_policy": "exclude_from_class_comparison",
+    "validation_steps": [
+      31,
+      39
+    ],
+    "verification_features": [
+      "local_053",
+      "network_044",
+      "network_046"
+    ],
+    "within_step_weighting": "n_illicit_times_n_licit"
+  },
+  "pr7_run": "run_hw8e_zob",
+  "pr8_run": "run_5c9434e6d165",
+  "pr9_version": "v1.0",
+  "process_id": 18496,
+  "run_id": "run_a8999965f427",
+  "status": "PASS_WITH_LIMITATIONS"
+}

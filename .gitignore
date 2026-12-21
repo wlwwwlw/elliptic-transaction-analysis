@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Original datasets
+elliptic_txs_features.csv
+elliptic_txs_classes.csv
+elliptic_txs_edgelist.csv
+Result.csv
+
+# Generated outputs
+outputs/
+*.zip
+
+# Local settings
+.vscode/

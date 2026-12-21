@@ -1,0 +1,4 @@
+temporal_status,features,median_abs_effect,max_abs_effect,feature_share_pct
+reported_fixed_reference_leakage,72,0.30260592271622494,0.741953732721119,43.63636363636363
+requires_availability_check,57,0.1814063818572036,0.6367886567777301,34.54545454545455
+reported_future_information,36,0.1377033826142502,0.6443107425346836,21.818181818181817

@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "different_process": "PASS",
+    "different_run_id": "PASS",
+    "independent_kernel": "PASS",
+    "same_checks": "PASS",
+    "same_diagnostic_summary": "PASS",
+    "same_environment": "PASS",
+    "same_inputs": "PASS",
+    "same_limitations": "PASS",
+    "same_notebook_source_sha256": "PASS",
+    "same_outputs": "PASS",
+    "same_parameters": "PASS",
+    "same_pr7_run": "PASS",
+    "same_pr8_run": "PASS",
+    "same_pr9_run": "PASS",
+    "same_version": "PASS"
+  },
+  "first_run": "run_236de0dae539",
+  "matched_outputs": 12,
+  "second_run": "run_edf4850d8cc3",
+  "status": "PASS",
+  "total_outputs": 12
+}

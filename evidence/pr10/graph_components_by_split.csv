@@ -1,0 +1,5 @@
+split,components,nodes,isolated_nodes,largest_component_nodes,components_with_illicit,components_with_licit,components_with_both,illicit_in_multi_illicit_components,licit_in_multi_licit_components,max_illicit_component_share_pct,max_licit_component_share_pct
+train,30,123287,0,7880,30,30,30,2954,23951,11.137440758293838,8.8931568619264336
+validation,9,33835,0,6393,9,9,9,955,7520,35.811518324607327,22.273936170212767
+test,10,46647,0,7140,10,10,10,636,10548,37.578616352201259,18.155100492984452
+all,49,203769,0,7880,49,49,49,4545,42019,7.5247524752475243,5.0691353911325825

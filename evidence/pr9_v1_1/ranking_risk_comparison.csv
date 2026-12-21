@@ -1,0 +1,4 @@
+scenario,n_features,n_reported_risk,reported_risk_share_pct
+all_features,165,108,65.45454545454545
+pooled_top15,15,13,86.66666666666667
+within_top15,15,14,93.33333333333333

@@ -1,0 +1,49 @@
+{
+  "alpha": 0.05,
+  "alternative": "delta_recall_B_minus_A > 0",
+  "demo": {
+    "illicit": 20,
+    "licit": 100,
+    "n_blocks": 100,
+    "p_B": 0.6,
+    "seed": 20261221,
+    "test": "one-sided exact binomial, Clopper-Pearson lower 95%, delta_pp=10*p-5"
+  },
+  "gate": "100*FP <= 5*N_licit for both, 100*abs(FP_B-FP_A) <= N_licit on validation and test",
+  "labels": "known only",
+  "minimum_useful_gain_pp": null,
+  "models": {
+    "A": 93,
+    "B": 165
+  },
+  "on_fail": "validation: no test; test: descriptive only",
+  "parameters": {
+    "alpha": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 5000,
+    "random_state": 11,
+    "solver": "lbfgs",
+    "tol": 0.0001
+  },
+  "question": "H04 v1.1",
+  "real_inference": "BLOCKED: no justified resampling design for 10 steps",
+  "real_method": "paired counts, totals, leave-one-step-out with fixed thresholds",
+  "regularization": "L2",
+  "scale": "train only",
+  "steps": [
+    [
+      1,
+      30
+    ],
+    [
+      31,
+      39
+    ],
+    [
+      40,
+      49
+    ]
+  ],
+  "threshold": "validation: score >= t, maximize TP then minimize FP then maximize t, allow +inf",
+  "version": "1.1"
+}

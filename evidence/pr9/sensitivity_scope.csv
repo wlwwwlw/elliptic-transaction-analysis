@@ -1,0 +1,3 @@
+scenario,n_steps,n_transactions,n_illicit,n_licit,n_pairs_within_steps
+all_comparable_steps,30,26905,2954,23951,2076852
+min_20_per_class,23,18517,2861,15656,1964508

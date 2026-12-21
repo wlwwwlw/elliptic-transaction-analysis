@@ -1,0 +1,38 @@
+{
+  "source_checks": {
+    "Структура признаков": "PASS",
+    "Структура классов": "PASS",
+    "Структура связей": "PASS",
+    "Уникальность ключей SRC01": "PASS",
+    "Уникальность ключей SRC02": "PASS",
+    "Совпадение ключей SRC01 и SRC02": "PASS",
+    "Допустимые классы": "FAIL",
+    "Временные шаги 1–49": "PASS",
+    "Числовые типы признаков": "PASS",
+    "Отсутствие пропусков и бесконечностей": "PASS",
+    "Корректность идентификаторов связей": "PASS",
+    "Все вершины графа присутствуют в SRC01": "PASS"
+  },
+  "acceptance": {
+    "AC01": "NOT_CHECKED",
+    "AC02": "NOT_CHECKED",
+    "AC03": "NOT_CHECKED",
+    "AC04": "NOT_CHECKED",
+    "AC05": "NOT_CHECKED",
+    "AC06": "NOT_CHECKED",
+    "AC07": "NOT_CHECKED"
+  },
+  "roundtrip": {},
+  "negative_case": null,
+  "status": "BLOCKED",
+  "run_id": "run_m0okg5al",
+  "pipeline_version": "v1.1-local",
+  "failed_stage": "Входной контроль QC",
+  "error_type": "ValueError",
+  "reason": "Входной контроль не пройден: Допустимые классы",
+  "failed_checks": [
+    "Допустимые классы"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"<string>\", line 58, in pipeline_stage\n  File \"<string>\", line 86, in <module>\nValueError: Входной контроль не пройден: Допустимые классы\n",
+  "created_utc": "2026-12-15T13:46:16.958669+00:00"
+}

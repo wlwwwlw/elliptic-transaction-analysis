@@ -1,0 +1,181 @@
+{
+  "run_id": "run_f6794a6331db",
+  "created_utc": "2026-12-09T08:42:21.166031+00:00",
+  "kernel_token": "6cae1e1179a84358bd5fbb195107aa11",
+  "process_id": 28208,
+  "practice": "PR8",
+  "version": "v1.0",
+  "hypothesis": "H04",
+  "route": "A",
+  "specification": "PR6 v1.1",
+  "code": {
+    "file": "Elliptic_Exploratory_Data_Analysis_PR8.ipynb",
+    "sha256": "4026f241541c8e6aa72bb1207794b649af1ad75952651fd27489d74b83610b81"
+  },
+  "inputs": {
+    "analytical_dataset": {
+      "file": "elliptic_transactions_v1.csv",
+      "pr7_run": "run_hw8e_zob",
+      "sha256": "717c3a184240150eea867ac615be96d59d847fd4d0c2828b42d725b9e1e65736"
+    },
+    "pr7_manifest": {
+      "sha256": "3607d8bed37129c3e41ff99372ec1be186c95d868c36004ccbf2e90416b57162"
+    },
+    "pr7_checks": {
+      "sha256": "2a44b662628ebd1a87af8d46f23e8b3ffd3e7a5da0bb868652066756a0881939"
+    },
+    "pr7_replay": {
+      "sha256": "85a720c9c86ca273ff401f0a71a1f89783b27256bedaa03512a28853766cd1de"
+    },
+    "raw_features": {
+      "file": "elliptic_txs_features.csv",
+      "sha256": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0"
+    }
+  },
+  "environment": {
+    "python": "3.14.3",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "parameters": {
+    "coverage_steps": [
+      1,
+      49
+    ],
+    "feature_analysis_steps": [
+      1,
+      30
+    ],
+    "class_comparison_steps": [
+      1,
+      30
+    ],
+    "local_features": 93,
+    "network_features": 72,
+    "correlation_method": "spearman",
+    "strong_correlation_threshold": 0.95,
+    "near_perfect_threshold": 0.99,
+    "iqr_multiplier": 1.5,
+    "visualization_seed": 42
+  },
+  "observations": {
+    "total": 203769,
+    "labeled": 46564,
+    "train": 123287,
+    "train_labeled": 26905,
+    "train_illicit": 2954,
+    "train_licit": 23951
+  },
+  "literature": {
+    "doi": "https://doi.org/10.1016/j.fsidi.2026.302124",
+    "repository": "https://github.com/nesfit/DeanonymizedEllipticBitcoinDataset",
+    "independent_validation": "NOT_CHECKED"
+  },
+  "limitations": [
+    "Incomplete target labels",
+    "Temporal heterogeneity of label coverage",
+    "QC05/AC06 NOT_CHECKED",
+    "Feature semantics based on published research",
+    "Exploratory results are not hypothesis testing"
+  ],
+  "outputs": {
+    "coverage_summary.csv": {
+      "sha256": "029b99f9de7f37f827a6dd79fa9c3e3af9ee8ccbe206be704d0d4368603fd410",
+      "bytes": 403
+    },
+    "feature_coverage.csv": {
+      "sha256": "123d27dec81dec1c7b73a3994973e3622456dedf90bd987b375f36f42519a66e",
+      "bytes": 5618
+    },
+    "label_status_summary.csv": {
+      "sha256": "01d1012fa2915018508f6120ea1bc2af15ea567fb4a5a1a3c356bc0a3db799e2",
+      "bytes": 96
+    },
+    "joint_coverage_by_class.csv": {
+      "sha256": "1c37cc2b9f59a7a2ce06b0b90cdc8b3d1a27888bc4f2ab6db9c2cd05d2de7422",
+      "bytes": 175
+    },
+    "coverage_by_split.csv": {
+      "sha256": "cd5179a5371c9da1c0006449f5671035b5cbefa46f4225c8a4fd7fa40dac33cd",
+      "bytes": 375
+    },
+    "coverage_by_step.csv": {
+      "sha256": "6dd79b66976fd9c91691da2d45e0fb1483d6a7e9d995d56c98a9c7a6a428b0da",
+      "bytes": 4164
+    },
+    "feature_descriptive_statistics.csv": {
+      "sha256": "e7f751e321fd637567f8d8fb7ab190faee337dcbac7f858a0e85088e5bfef64b",
+      "bytes": 56459
+    },
+    "extreme_value_diagnostic.csv": {
+      "sha256": "47b1504574f0f68596247137e011a5dd0d04ffbbd89395f8509c6489a34c56ed",
+      "bytes": 148
+    },
+    "extreme_value_sensitivity.csv": {
+      "sha256": "8cd454ee2abc05ed5952006091b97a54e1d84fc788274ed4ac63249a7cafc4ab",
+      "bytes": 477
+    },
+    "feature_class_comparison.csv": {
+      "sha256": "d66f366d082a0e336c3f992ccd713b37934d84919236bc02f1bf297dc95d1c92",
+      "bytes": 41126
+    },
+    "feature_dictionary_pr8_v1.csv": {
+      "sha256": "e2e55fb304a48ef26f90aa8b1d52ebf8d695e7bd8d66bb7db9d685784ba73dcd",
+      "bytes": 50273
+    },
+    "interpreted_feature_comparison.csv": {
+      "sha256": "067db4d9323bd36462aea9b0d1cba30063f5c4a788103a2b5360c1ff5c8c35f7",
+      "bytes": 97528
+    },
+    "temporal_risk_summary.csv": {
+      "sha256": "623f230be3bff8baa45ec27bd95d3f44813066234721ac7a826eedb0a3fba307",
+      "bytes": 513
+    },
+    "top15_feature_diagnostics.csv": {
+      "sha256": "558e5692e9d4ea0547086f85f477daaa35838920de84c8fc8445b31b2e8f29cf",
+      "bytes": 9363
+    },
+    "spearman_correlation_matrix.csv": {
+      "sha256": "ce871af2e05760082ca402b8160e8d0927ed7804b8a360092586753a0fa98f80",
+      "bytes": 561719
+    },
+    "feature_correlation_pairs.csv": {
+      "sha256": "7a5643b2d1a8fb3eeefc403f3a2b69e6dd54ec7834dd3562bc689bffac7f827e",
+      "bytes": 1045320
+    },
+    "correlation_summary.csv": {
+      "sha256": "d79abd262a579188a5dc51fd1e49b4a157c1c0d568afe44c55bfa4c76fb2c32b",
+      "bytes": 419
+    },
+    "interpreted_strong_correlations.csv": {
+      "sha256": "d9c5727415a91508652b2f2ada8d4c034b348259e53e355ca62c3d891e9511e6",
+      "bytes": 28018
+    },
+    "coverage_overview.png": {
+      "sha256": "1d58d450c6077b1914805e07dd4cac09f601c7b48f28c9c6d8811339e9b504b9",
+      "bytes": 53796
+    },
+    "coverage_by_time_step.png": {
+      "sha256": "4e495adefe3697b0d96eab50a91372732b930f6e5b466f48b005d2ef1b3e76fc",
+      "bytes": 145619
+    },
+    "feature_rank_differences.png": {
+      "sha256": "ad0979fa549049bdf830bde1cc2e0fe1614e4c9165300010d680950706cfe389",
+      "bytes": 105244
+    },
+    "feature_scope_rank_differences.png": {
+      "sha256": "c592cf5278150c898cb5f21a301e221ced27e9a57a18837ee19d6efed4abe3ef",
+      "bytes": 132878
+    },
+    "selected_feature_distributions.png": {
+      "sha256": "e8eb6d3e6e17801ba5a0270f0244e6b0455915597aadae20f5a2befe93eb63dd",
+      "bytes": 136060
+    },
+    "spearman_correlation_heatmap.png": {
+      "sha256": "f06739a5cabfb5bac995c27573903f7c9bfafffe1d6c9131dc6a47fb9e6d93e9",
+      "bytes": 207836
+    }
+  }
+}

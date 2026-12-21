@@ -1,0 +1,166 @@
+{
+  "first_run": "run_f6794a6331db",
+  "second_run": "run_5c9434e6d165",
+  "created_utc": "2026-12-09T08:47:03.817647+00:00",
+  "status": "PASS",
+  "checks": {
+    "Новое ядро Python": "PASS",
+    "Новый процесс Python": "PASS",
+    "Разные папки запусков": "PASS",
+    "Входные файлы": "PASS",
+    "Исходный код": "PASS",
+    "Версия анализа": "PASS",
+    "Версия спецификации": "PASS",
+    "Параметры анализа": "PASS",
+    "Вычислительная среда": "PASS",
+    "Состав наблюдений": "PASS",
+    "Перечень выходных файлов": "PASS",
+    "Содержательные выходы": "PASS"
+  },
+  "outputs": [
+    {
+      "file": "coverage_summary.csv",
+      "first_sha256": "029b99f9de7f37f827a6dd79fa9c3e3af9ee8ccbe206be704d0d4368603fd410",
+      "second_sha256": "029b99f9de7f37f827a6dd79fa9c3e3af9ee8ccbe206be704d0d4368603fd410",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_coverage.csv",
+      "first_sha256": "123d27dec81dec1c7b73a3994973e3622456dedf90bd987b375f36f42519a66e",
+      "second_sha256": "123d27dec81dec1c7b73a3994973e3622456dedf90bd987b375f36f42519a66e",
+      "status": "PASS"
+    },
+    {
+      "file": "label_status_summary.csv",
+      "first_sha256": "01d1012fa2915018508f6120ea1bc2af15ea567fb4a5a1a3c356bc0a3db799e2",
+      "second_sha256": "01d1012fa2915018508f6120ea1bc2af15ea567fb4a5a1a3c356bc0a3db799e2",
+      "status": "PASS"
+    },
+    {
+      "file": "joint_coverage_by_class.csv",
+      "first_sha256": "1c37cc2b9f59a7a2ce06b0b90cdc8b3d1a27888bc4f2ab6db9c2cd05d2de7422",
+      "second_sha256": "1c37cc2b9f59a7a2ce06b0b90cdc8b3d1a27888bc4f2ab6db9c2cd05d2de7422",
+      "status": "PASS"
+    },
+    {
+      "file": "coverage_by_split.csv",
+      "first_sha256": "cd5179a5371c9da1c0006449f5671035b5cbefa46f4225c8a4fd7fa40dac33cd",
+      "second_sha256": "cd5179a5371c9da1c0006449f5671035b5cbefa46f4225c8a4fd7fa40dac33cd",
+      "status": "PASS"
+    },
+    {
+      "file": "coverage_by_step.csv",
+      "first_sha256": "6dd79b66976fd9c91691da2d45e0fb1483d6a7e9d995d56c98a9c7a6a428b0da",
+      "second_sha256": "6dd79b66976fd9c91691da2d45e0fb1483d6a7e9d995d56c98a9c7a6a428b0da",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_descriptive_statistics.csv",
+      "first_sha256": "e7f751e321fd637567f8d8fb7ab190faee337dcbac7f858a0e85088e5bfef64b",
+      "second_sha256": "e7f751e321fd637567f8d8fb7ab190faee337dcbac7f858a0e85088e5bfef64b",
+      "status": "PASS"
+    },
+    {
+      "file": "extreme_value_diagnostic.csv",
+      "first_sha256": "47b1504574f0f68596247137e011a5dd0d04ffbbd89395f8509c6489a34c56ed",
+      "second_sha256": "47b1504574f0f68596247137e011a5dd0d04ffbbd89395f8509c6489a34c56ed",
+      "status": "PASS"
+    },
+    {
+      "file": "extreme_value_sensitivity.csv",
+      "first_sha256": "8cd454ee2abc05ed5952006091b97a54e1d84fc788274ed4ac63249a7cafc4ab",
+      "second_sha256": "8cd454ee2abc05ed5952006091b97a54e1d84fc788274ed4ac63249a7cafc4ab",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_class_comparison.csv",
+      "first_sha256": "d66f366d082a0e336c3f992ccd713b37934d84919236bc02f1bf297dc95d1c92",
+      "second_sha256": "d66f366d082a0e336c3f992ccd713b37934d84919236bc02f1bf297dc95d1c92",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_dictionary_pr8_v1.csv",
+      "first_sha256": "e2e55fb304a48ef26f90aa8b1d52ebf8d695e7bd8d66bb7db9d685784ba73dcd",
+      "second_sha256": "e2e55fb304a48ef26f90aa8b1d52ebf8d695e7bd8d66bb7db9d685784ba73dcd",
+      "status": "PASS"
+    },
+    {
+      "file": "interpreted_feature_comparison.csv",
+      "first_sha256": "067db4d9323bd36462aea9b0d1cba30063f5c4a788103a2b5360c1ff5c8c35f7",
+      "second_sha256": "067db4d9323bd36462aea9b0d1cba30063f5c4a788103a2b5360c1ff5c8c35f7",
+      "status": "PASS"
+    },
+    {
+      "file": "temporal_risk_summary.csv",
+      "first_sha256": "623f230be3bff8baa45ec27bd95d3f44813066234721ac7a826eedb0a3fba307",
+      "second_sha256": "623f230be3bff8baa45ec27bd95d3f44813066234721ac7a826eedb0a3fba307",
+      "status": "PASS"
+    },
+    {
+      "file": "top15_feature_diagnostics.csv",
+      "first_sha256": "558e5692e9d4ea0547086f85f477daaa35838920de84c8fc8445b31b2e8f29cf",
+      "second_sha256": "558e5692e9d4ea0547086f85f477daaa35838920de84c8fc8445b31b2e8f29cf",
+      "status": "PASS"
+    },
+    {
+      "file": "spearman_correlation_matrix.csv",
+      "first_sha256": "ce871af2e05760082ca402b8160e8d0927ed7804b8a360092586753a0fa98f80",
+      "second_sha256": "ce871af2e05760082ca402b8160e8d0927ed7804b8a360092586753a0fa98f80",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_correlation_pairs.csv",
+      "first_sha256": "7a5643b2d1a8fb3eeefc403f3a2b69e6dd54ec7834dd3562bc689bffac7f827e",
+      "second_sha256": "7a5643b2d1a8fb3eeefc403f3a2b69e6dd54ec7834dd3562bc689bffac7f827e",
+      "status": "PASS"
+    },
+    {
+      "file": "correlation_summary.csv",
+      "first_sha256": "d79abd262a579188a5dc51fd1e49b4a157c1c0d568afe44c55bfa4c76fb2c32b",
+      "second_sha256": "d79abd262a579188a5dc51fd1e49b4a157c1c0d568afe44c55bfa4c76fb2c32b",
+      "status": "PASS"
+    },
+    {
+      "file": "interpreted_strong_correlations.csv",
+      "first_sha256": "d9c5727415a91508652b2f2ada8d4c034b348259e53e355ca62c3d891e9511e6",
+      "second_sha256": "d9c5727415a91508652b2f2ada8d4c034b348259e53e355ca62c3d891e9511e6",
+      "status": "PASS"
+    },
+    {
+      "file": "coverage_overview.png",
+      "first_sha256": "1d58d450c6077b1914805e07dd4cac09f601c7b48f28c9c6d8811339e9b504b9",
+      "second_sha256": "1d58d450c6077b1914805e07dd4cac09f601c7b48f28c9c6d8811339e9b504b9",
+      "status": "PASS"
+    },
+    {
+      "file": "coverage_by_time_step.png",
+      "first_sha256": "4e495adefe3697b0d96eab50a91372732b930f6e5b466f48b005d2ef1b3e76fc",
+      "second_sha256": "4e495adefe3697b0d96eab50a91372732b930f6e5b466f48b005d2ef1b3e76fc",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_rank_differences.png",
+      "first_sha256": "ad0979fa549049bdf830bde1cc2e0fe1614e4c9165300010d680950706cfe389",
+      "second_sha256": "ad0979fa549049bdf830bde1cc2e0fe1614e4c9165300010d680950706cfe389",
+      "status": "PASS"
+    },
+    {
+      "file": "feature_scope_rank_differences.png",
+      "first_sha256": "c592cf5278150c898cb5f21a301e221ced27e9a57a18837ee19d6efed4abe3ef",
+      "second_sha256": "c592cf5278150c898cb5f21a301e221ced27e9a57a18837ee19d6efed4abe3ef",
+      "status": "PASS"
+    },
+    {
+      "file": "selected_feature_distributions.png",
+      "first_sha256": "e8eb6d3e6e17801ba5a0270f0244e6b0455915597aadae20f5a2befe93eb63dd",
+      "second_sha256": "e8eb6d3e6e17801ba5a0270f0244e6b0455915597aadae20f5a2befe93eb63dd",
+      "status": "PASS"
+    },
+    {
+      "file": "spearman_correlation_heatmap.png",
+      "first_sha256": "f06739a5cabfb5bac995c27573903f7c9bfafffe1d6c9131dc6a47fb9e6d93e9",
+      "second_sha256": "f06739a5cabfb5bac995c27573903f7c9bfafffe1d6c9131dc6a47fb9e6d93e9",
+      "status": "PASS"
+    }
+  ]
+}

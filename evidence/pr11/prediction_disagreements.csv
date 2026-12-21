@@ -1,0 +1,17 @@
+split,y_illicit,case,count
+test,0,both,571
+test,0,neither,9063
+test,0,only_A,341
+test,0,only_B,573
+test,1,both,209
+test,1,neither,245
+test,1,only_A,77
+test,1,only_B,105
+validation,0,both,174
+validation,0,neither,6945
+validation,0,only_A,200
+validation,0,only_B,201
+validation,1,both,79
+validation,1,neither,556
+validation,1,only_A,77
+validation,1,only_B,243

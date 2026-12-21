@@ -1,0 +1,14 @@
+{
+  "above_target": false,
+  "alpha": 0.05,
+  "blocks": 100,
+  "delta_pp": 1.1,
+  "label": "DEMO",
+  "lower95_pp": 0.23093921446838106,
+  "p_greater": 0.017600100108852428,
+  "reject_H0": true,
+  "target_pp": 1.0,
+  "upper95_pp": 5.0,
+  "wins_A": 39,
+  "wins_B": 61
+}

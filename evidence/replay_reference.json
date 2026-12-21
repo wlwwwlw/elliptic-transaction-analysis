@@ -1,0 +1,76 @@
+{
+  "kernel_pid": 24364,
+  "session_id": "920526b0b8bf4198b1669f974fb52682",
+  "manifest": {
+    "run_id": "run_4bu5_x6v",
+    "created_utc": "2026-12-09T01:34:22.777952+00:00",
+    "status": "PASS_WITH_LIMITATIONS",
+    "route": "A",
+    "hypothesis": "H04",
+    "specification": "PR6 v1.1",
+    "pipeline_version": "v1.0-local",
+    "code": {
+      "notebook": "Elliptic_Data_Preprocessing_PR7.ipynb",
+      "sha256_sources": "c463b9e94b5953dda1b4e04472084b9fc475bfabac4f166c9874bbf7a7d0f954"
+    },
+    "environment": {
+      "python": "3.14.3",
+      "pandas": "3.1.2",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2"
+    },
+    "split": {
+      "train": [
+        1,
+        30
+      ],
+      "validation": [
+        31,
+        39
+      ],
+      "test": [
+        40,
+        49
+      ]
+    },
+    "inputs": {
+      "elliptic_txs_features.csv": {
+        "path": "elliptic_txs_features.csv",
+        "sha256": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0"
+      },
+      "elliptic_txs_classes.csv": {
+        "path": "elliptic_txs_classes.csv",
+        "sha256": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493"
+      },
+      "elliptic_txs_edgelist.csv": {
+        "path": "elliptic_txs_edgelist.csv",
+        "sha256": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e"
+      }
+    },
+    "outputs": {
+      "elliptic_transactions_v1.csv": {
+        "sha256": "717c3a184240150eea867ac615be96d59d847fd4d0c2828b42d725b9e1e65736",
+        "size_bytes": 709326365
+      },
+      "elliptic_labeled_v1.csv": {
+        "sha256": "59c2a208d917ac4710d8f68843d6726b75285f22228faf151376ca90ff2b91ee",
+        "size_bytes": 160791580
+      },
+      "time_step_statistics.csv": {
+        "sha256": "f6584fa426b98a639625d48cf54cae7c257353d600cbfe58002e47a00ed9d961",
+        "size_bytes": 3284
+      },
+      "checks.json": {
+        "sha256": "2a44b662628ebd1a87af8d46f23e8b3ffd3e7a5da0bb868652066756a0881939",
+        "size_bytes": 1513
+      },
+      "exceptions.csv": {
+        "sha256": "142a0dd3f41f0435812474830afdde0f6b5c5f126a82e1ff74a4be5f7cfc76d2",
+        "size_bytes": 20
+      }
+    },
+    "limitations": [
+      "QC05/AC06: temporal feature availability not verified"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "coefficients_sha256": "ae6c094dee7ac82dc75e5d2272f086be1c18b66264e977ad25b38c6bc8c932d8",
+  "fit_sha256": "d26382e6acc6dee5eb1ad962c57992eff13beab26afc0949a1c56659aa9b2784",
+  "protocol_sha256": "d982132ddee7d22d2b0165a6c1d236cc00933c247b02f633f29073b170520302",
+  "thresholds": {
+    "A": 0.9199353200325738,
+    "B": 0.9910592656777251
+  }
+}

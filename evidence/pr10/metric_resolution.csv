@@ -1,0 +1,3 @@
+split,illicit_denominator,licit_denominator,one_tp_recall_pp,one_fp_fpr_pp,max_fp_under_cap,max_abs_fp_difference_under_gap
+validation,955,7520,0.10471204188481675,0.013297872340425532,376,75
+test,636,10548,0.15723270440251572,0.0094804702313234738,527,105

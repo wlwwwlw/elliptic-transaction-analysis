@@ -1,0 +1,11 @@
+# Preserve original bytes for reproducibility checks
+evidence/**/*.csv -text
+evidence/**/*.json -text
+evidence/**/*.md -text
+evidence/**/*.txt -text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
