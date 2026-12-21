@@ -1,0 +1,9 @@
+scenario,label,n,both,LR_only,XGB_only,neither
+S0,illicit,636,283,31,114,208
+S0,licit,10548,246,898,407,8997
+late,illicit,169,4,20,3,142
+late,licit,6518,174,558,270,5516
+early,illicit,467,279,11,111,66
+early,licit,4030,72,340,137,3481
+S4,illicit,636,1,3,386,246
+S4,licit,10548,2,361,772,9413

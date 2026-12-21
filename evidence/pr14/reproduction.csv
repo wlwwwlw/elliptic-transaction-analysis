@@ -1,0 +1,3 @@
+model,n,mode,threshold,max_abs_score_diff,different
+LR,11184,saved,0.99105926567772507,0,0
+XGBoost,11184,saved,0.38364970684051514,0,0

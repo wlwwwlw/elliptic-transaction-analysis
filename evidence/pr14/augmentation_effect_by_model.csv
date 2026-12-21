@@ -1,0 +1,3 @@
+algorithm,contrast,scenario,n,illicit,licit,tp_base,tp_candidate,fp_base,fp_candidate,recall_base,recall_candidate,delta_recall_pp,fpr_base,fpr_candidate,delta_fpr_pp,fpr_gate,recall_higher,fp_limit,fp_gap_limit,validation_gate,eligible,win,decision
+LR,augmented minus original,S5,11184,636,10548,314,315,1144,1059,49.371069182389938,49.528301886792455,0.15723270440251572,10.845657944634054,10.039817974971559,-0.80583996966249527,False,True,527,105,True,False,False,нарушены условия FPR
+XGBoost,augmented minus original,S5,11184,636,10548,397,402,653,691,62.421383647798741,63.20754716981132,0.78616352201257866,6.1907470610542283,6.5510049298445203,0.36025786879029198,False,True,527,105,True,False,False,нарушены условия FPR

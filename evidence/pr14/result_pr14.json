@@ -1,0 +1,19 @@
+{
+  "QC05": "NOT_CHECKED",
+  "candidate": "XGBoost",
+  "criterion": "no_confirmed_advantage",
+  "decision": "Во всех трёх сравнениях преимущество при заданных ограничениях не установлено.",
+  "formal_decision": null,
+  "handoff": "pr15_comparison.csv",
+  "main_status": {
+    "S0": "нарушены условия FPR",
+    "S4": "нарушены условия FPR",
+    "late": "нарушены условия FPR"
+  },
+  "noise_n": 30,
+  "plot_request": "Как меняется разность полноты XGBoost и LR при переходе к шагам 43–49 и замене сетевых полей? Для строк S0, late и S4 показать разность полноты в п.п. с линией нуля и отдельно FPR обеих моделей с пределом 5%. Указать n, числа illicit и licit, отметить разрыв FPR свыше 1 п.п. Срезы пересекаются, поздний период уже изучен.",
+  "recall_direction": "Направление преимущества по полноте зависит от условий.",
+  "source": "run_af7a2f3c74d9",
+  "stable_advantage": false,
+  "synthetic_n": 2954
+}

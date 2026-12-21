@@ -1,0 +1,3 @@
+scenario,n,illicit,licit,tp_base,tp_candidate,fp_base,fp_candidate,recall_base,recall_candidate,delta_recall_pp,fpr_base,fpr_candidate,delta_fpr_pp,fpr_gate,recall_higher,fp_limit,fp_gap_limit,validation_gate,eligible,win,decision
+S0,11184,636,10548,314,397,1144,653,49.371069182389938,62.421383647798741,13.050314465408805,10.845657944634054,6.1907470610542283,-4.6549108835798254,False,True,527,105,True,False,False,нарушены условия FPR
+S5,11184,636,10548,315,402,1059,691,49.528301886792455,63.20754716981132,13.679245283018869,10.039817974971559,6.5510049298445203,-3.4888130451270385,False,True,527,105,True,False,False,нарушены условия FPR

@@ -1,0 +1,115 @@
+{
+  "QC05": "NOT_CHECKED",
+  "S0": "original",
+  "S1": 0.01,
+  "S2": 0.1,
+  "S3": {
+    "repeats": 30,
+    "sd": 0.05,
+    "start_seed": 202613,
+    "unique_gt": 20
+  },
+  "S4": "replace 72 network fields by medians of labeled training data before scaling",
+  "S5": {
+    "calibration": "new train, same validation rule",
+    "enabled": true,
+    "neighbors": 5,
+    "new_per_illicit": 1,
+    "seed": 1405
+  },
+  "bootstrap": {
+    "blocks": 5,
+    "repeats": 2000,
+    "seed": 1449,
+    "width": 2
+  },
+  "drift": "two-sample KS statistic and fraction outside train range, known rows only",
+  "early": [
+    40,
+    42
+  ],
+  "examples": "first two by step and text txId per distinct pair of outcomes or transitions",
+  "known_only": true,
+  "late": [
+    43,
+    49
+  ],
+  "main_criterion": "delta recall > 0, each FPR <= 5%, abs gap <= 1 pp, original validation gate",
+  "masks": {
+    "counts": [
+      18,
+      36,
+      54
+    ],
+    "nested": true,
+    "repeats": 10,
+    "seed": 14014
+  },
+  "model_mode": "saved",
+  "observed_history": true,
+  "omit": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "origin": "run_hw8e_zob",
+  "original_cuts": {
+    "base": "0.9910592656777251",
+    "candidate": "0.38364970684051514"
+  },
+  "positive": "illicit",
+  "primary": [
+    "late",
+    "S4"
+  ],
+  "quantiles": [
+    0.05,
+    0.5,
+    0.95
+  ],
+  "queue_pct": [
+    1,
+    5,
+    10
+  ],
+  "rank": "score descending, text txId ascending, floor",
+  "rules": [
+    "fpr5",
+    "half",
+    "f1_limit"
+  ],
+  "secondary": [
+    "early",
+    "leave_one_step_out",
+    "masking",
+    "noise",
+    "prevalence",
+    "time_models",
+    "ranking",
+    "distribution",
+    "blocks",
+    "paired_errors",
+    "S5"
+  ],
+  "selected": "XGBoost",
+  "source": "run_af7a2f3c74d9",
+  "test": [
+    40,
+    49
+  ],
+  "train": [
+    1,
+    30
+  ],
+  "validation": [
+    31,
+    39
+  ]
+}

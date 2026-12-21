@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "checks": true,
+    "environment": true,
+    "first_outputs_intact": true,
+    "inputs": true,
+    "new_process": true,
+    "new_run": true,
+    "new_session": true,
+    "origin": true,
+    "outputs": true,
+    "protocol": true,
+    "source_hash": true
+  },
+  "first_run": "run_8074f9161b18",
+  "matched": 53,
+  "second_run": "run_5db947a63e35",
+  "status": "PASS",
+  "total": 53
+}
