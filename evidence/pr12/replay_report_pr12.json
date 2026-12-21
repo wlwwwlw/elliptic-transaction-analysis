@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "artifacts": true,
+    "checks": true,
+    "environment": true,
+    "inputs": true,
+    "new_process": true,
+    "new_session": true,
+    "notebook": true,
+    "origin": true,
+    "pr10_run": true,
+    "protocol": true,
+    "separate_run": true,
+    "source_hash": true,
+    "source_run": true
+  },
+  "first_run": "run_da574dd906e3",
+  "matched": 13,
+  "second_run": "run_915a030ba8cd",
+  "status": "PASS",
+  "total": 13
+}

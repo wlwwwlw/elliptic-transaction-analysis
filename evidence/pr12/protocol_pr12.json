@@ -1,0 +1,37 @@
+{
+  "exploratory_split": true,
+  "formal_decision": null,
+  "hypothesis": "H04 v1.1",
+  "max_fpr_pct": 5,
+  "max_gap_pp": 1,
+  "mode": "full",
+  "order": "B-A",
+  "periods": {
+    "early": [
+      40,
+      42
+    ],
+    "late": [
+      43,
+      49
+    ],
+    "test": [
+      40,
+      49
+    ]
+  },
+  "queue_pct": [
+    1,
+    5,
+    10
+  ],
+  "queue_size": "floor(n*pct/100)",
+  "retrospective": true,
+  "source_run": "run_c873aa7927cf",
+  "target": "delta_recall_pp",
+  "thresholds": {
+    "A": 0.9199353200325738,
+    "B": 0.9910592656777251
+  },
+  "tie_rule": "score descending, txId ascending as text"
+}

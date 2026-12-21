@@ -1,0 +1,7 @@
+period,steps,label,n,both,only_A,only_B,neither,net_change
+test,40–49,illicit,636,209,77,105,245,28
+test,40–49,licit,10548,571,341,573,9063,232
+early,40–42,illicit,467,202,74,88,103,14
+early,40–42,licit,4030,163,110,249,3508,139
+late,43–49,illicit,169,7,3,17,142,14
+late,43–49,licit,6518,408,231,324,5555,93
