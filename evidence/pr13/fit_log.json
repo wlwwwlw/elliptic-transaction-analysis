@@ -1,0 +1,370 @@
+[
+  {
+    "algo": "LR",
+    "fold": 1,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 1,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 1,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 1,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 1,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 1,
+    "group": "A",
+    "notes": [
+      "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+    ]
+  },
+  {
+    "algo": "LR",
+    "fold": 1,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 1,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 1,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 1,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 1,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 1,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": 1,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 1,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 1,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 1,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 1,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 1,
+    "group": "C",
+    "notes": [
+      "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+    ]
+  },
+  {
+    "algo": "LR",
+    "fold": 2,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 2,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 2,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 2,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 2,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 2,
+    "group": "A",
+    "notes": [
+      "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+    ]
+  },
+  {
+    "algo": "LR",
+    "fold": 2,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 2,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 2,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 2,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 2,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 2,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": 2,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 2,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 2,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 2,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 2,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 2,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": 3,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 3,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 3,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 3,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 3,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 3,
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": 3,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 3,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 3,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 3,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 3,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 3,
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": 3,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "RF",
+    "fold": 3,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": 3,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "LightGBM",
+    "fold": 3,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "CatBoost",
+    "fold": 3,
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "MLP",
+    "fold": 3,
+    "group": "C",
+    "notes": [
+      "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+    ]
+  },
+  {
+    "algo": "LR",
+    "fold": "final",
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": "final",
+    "group": "A",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": "final",
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": "final",
+    "group": "B",
+    "notes": []
+  },
+  {
+    "algo": "LR",
+    "fold": "final",
+    "group": "C",
+    "notes": []
+  },
+  {
+    "algo": "XGBoost",
+    "fold": "final",
+    "group": "C",
+    "notes": []
+  }
+]

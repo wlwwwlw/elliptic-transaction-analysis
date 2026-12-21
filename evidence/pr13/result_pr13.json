@@ -1,0 +1,86 @@
+{
+  "baseline_differences": [
+    {
+      "different": 0,
+      "group": "A",
+      "n": 19659
+    },
+    {
+      "different": 0,
+      "group": "B",
+      "n": 19659
+    }
+  ],
+  "candidate": "XGBoost",
+  "conclusion": "На шагах 40–49 из 11184 размеченных операций 636 относятся к illicit. LR выявила 314, XGBoost выявил 397. Изменение полноты +13.050 п.п. Ложных срабатываний у базы 1144, у кандидата 653. Изменение FPR -4.655 п.п. Условия FPR нарушены. Превосходство при сопоставимом FPR не установлено. Граница вывода ограничена известными метками и историческими признаками.",
+  "eligible": false,
+  "formal_decision": null,
+  "limited": [
+    {
+      "algo": "MLP",
+      "fold": 1,
+      "group": "A",
+      "notes": [
+        "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+      ]
+    },
+    {
+      "algo": "MLP",
+      "fold": 1,
+      "group": "C",
+      "notes": [
+        "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+      ]
+    },
+    {
+      "algo": "MLP",
+      "fold": 2,
+      "group": "A",
+      "notes": [
+        "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+      ]
+    },
+    {
+      "algo": "MLP",
+      "fold": 3,
+      "group": "C",
+      "notes": [
+        "Stochastic Optimizer: Maximum iterations (180) reached and the optimization hasn't converged yet."
+      ]
+    }
+  ],
+  "test": {
+    "delta_fpr_pp": -4.654910883579825,
+    "delta_recall_pp": 13.050314465408805,
+    "fp_base": 1144,
+    "fp_candidate": 653,
+    "fpr_base": 10.845657944634054,
+    "fpr_candidate": 6.190747061054228,
+    "fpr_gate": false,
+    "illicit": 636,
+    "licit": 10548,
+    "n": 11184,
+    "recall_base": 49.37106918238994,
+    "recall_candidate": 62.42138364779874,
+    "recall_higher": true,
+    "tp_base": 314,
+    "tp_candidate": 397
+  },
+  "validation": {
+    "delta_fpr_pp": -0.4654255319148936,
+    "delta_recall_pp": 62.617801047120416,
+    "fp_base": 375,
+    "fp_candidate": 340,
+    "fpr_base": 4.986702127659575,
+    "fpr_candidate": 4.5212765957446805,
+    "fpr_gate": true,
+    "illicit": 955,
+    "licit": 7520,
+    "n": 8475,
+    "recall_base": 33.717277486910994,
+    "recall_candidate": 96.33507853403141,
+    "recall_higher": true,
+    "tp_base": 322,
+    "tp_candidate": 920
+  }
+}

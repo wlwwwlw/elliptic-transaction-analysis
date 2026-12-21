@@ -1,0 +1,74 @@
+[
+  {
+    "limit": false,
+    "model": "LR",
+    "notes": [],
+    "scheme": "random"
+  },
+  {
+    "limit": false,
+    "model": "RF",
+    "notes": [],
+    "scheme": "random"
+  },
+  {
+    "limit": false,
+    "model": "XGBoost",
+    "notes": [],
+    "scheme": "random"
+  },
+  {
+    "limit": false,
+    "model": "LightGBM",
+    "notes": [],
+    "scheme": "random"
+  },
+  {
+    "limit": false,
+    "model": "CatBoost",
+    "notes": [],
+    "scheme": "random"
+  },
+  {
+    "limit": false,
+    "model": "MLP",
+    "notes": [],
+    "scheme": "random"
+  },
+  {
+    "limit": false,
+    "model": "LR",
+    "notes": [],
+    "scheme": "time"
+  },
+  {
+    "limit": false,
+    "model": "RF",
+    "notes": [],
+    "scheme": "time"
+  },
+  {
+    "limit": false,
+    "model": "XGBoost",
+    "notes": [],
+    "scheme": "time"
+  },
+  {
+    "limit": false,
+    "model": "LightGBM",
+    "notes": [],
+    "scheme": "time"
+  },
+  {
+    "limit": false,
+    "model": "CatBoost",
+    "notes": [],
+    "scheme": "time"
+  },
+  {
+    "limit": false,
+    "model": "MLP",
+    "notes": [],
+    "scheme": "time"
+  }
+]

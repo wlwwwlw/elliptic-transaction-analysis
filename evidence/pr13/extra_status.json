@@ -1,0 +1,18 @@
+{
+  "graph": "PASS",
+  "models": [
+    "LR",
+    "RF",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "MLP",
+    "Mean4",
+    "XGB tuned",
+    "GCN",
+    "GraphSAGE",
+    "GAT"
+  ],
+  "protocol": "19af59928f672cf195252d9e7e5e3b43455697fd886b86ec1f03114c30743895",
+  "search": "Optuna TPE"
+}

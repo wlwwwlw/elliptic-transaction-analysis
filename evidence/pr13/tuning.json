@@ -1,0 +1,105 @@
+{
+  "candidates": [
+    {
+      "colsample_bytree": 1.0,
+      "eta": 0.08,
+      "max_depth": 5,
+      "min_child_weight": 4,
+      "power": 1.0,
+      "rounds": 140,
+      "subsample": 1.0
+    },
+    {
+      "colsample_bytree": 1.0,
+      "eta": 0.12,
+      "max_depth": 6,
+      "min_child_weight": 2,
+      "power": 0.0,
+      "rounds": 90,
+      "subsample": 0.8
+    },
+    {
+      "colsample_bytree": 1.0,
+      "eta": 0.035,
+      "max_depth": 7,
+      "min_child_weight": 2,
+      "power": 1.0,
+      "rounds": 200,
+      "subsample": 1.0
+    },
+    {
+      "colsample_bytree": 0.8,
+      "eta": 0.055,
+      "max_depth": 6,
+      "min_child_weight": 4,
+      "power": 1.0,
+      "rounds": 140,
+      "subsample": 0.8
+    },
+    {
+      "colsample_bytree": 1.0,
+      "eta": 0.12,
+      "max_depth": 3,
+      "min_child_weight": 2,
+      "power": 0.0,
+      "rounds": 90,
+      "subsample": 0.8
+    },
+    {
+      "colsample_bytree": 0.8,
+      "eta": 0.12,
+      "max_depth": 6,
+      "min_child_weight": 8,
+      "power": 0.0,
+      "rounds": 90,
+      "subsample": 0.8
+    },
+    {
+      "colsample_bytree": 0.8,
+      "eta": 0.12,
+      "max_depth": 4,
+      "min_child_weight": 8,
+      "power": 0.5,
+      "rounds": 90,
+      "subsample": 0.8
+    },
+    {
+      "colsample_bytree": 0.8,
+      "eta": 0.035,
+      "max_depth": 4,
+      "min_child_weight": 8,
+      "power": 0.5,
+      "rounds": 200,
+      "subsample": 0.8
+    },
+    {
+      "colsample_bytree": 0.8,
+      "eta": 0.035,
+      "max_depth": 4,
+      "min_child_weight": 8,
+      "power": 0.5,
+      "rounds": 200,
+      "subsample": 1.0
+    },
+    {
+      "colsample_bytree": 0.8,
+      "eta": 0.035,
+      "max_depth": 4,
+      "min_child_weight": 8,
+      "power": 0.5,
+      "rounds": 200,
+      "subsample": 1.0
+    }
+  ],
+  "engine": "Optuna TPE",
+  "params": {
+    "colsample_bytree": 1.0,
+    "eta": 0.12,
+    "max_depth": 6,
+    "min_child_weight": 2,
+    "power": 0.0,
+    "rounds": 90,
+    "subsample": 0.8
+  },
+  "selected": 1
+}

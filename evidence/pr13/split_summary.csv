@@ -1,0 +1,7 @@
+scheme,part,n,illicit,licit,first,last
+random,train,26905,2609,24296,1,49
+random,validation,8475,852,7623,1,49
+random,test,11184,1084,10100,1,49
+time,train,26905,2954,23951,1,30
+time,validation,8475,955,7520,31,39
+time,test,11184,636,10548,40,49

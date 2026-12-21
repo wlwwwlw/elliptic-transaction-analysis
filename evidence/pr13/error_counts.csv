@@ -1,0 +1,9 @@
+case_base,case_candidate,size
+FN,FN,208
+FN,TP,114
+FP,FP,246
+FP,TN,898
+TN,FP,407
+TN,TN,8997
+TP,FN,31
+TP,TP,283
