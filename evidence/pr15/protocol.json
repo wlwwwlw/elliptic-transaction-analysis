@@ -1,0 +1,60 @@
+{
+  "QC05": "NOT_CHECKED",
+  "cuts": {
+    "base": "0.9910592656777251",
+    "candidate": "0.38364970684051514"
+  },
+  "early": [
+    40,
+    42
+  ],
+  "features": 165,
+  "fpr_gap_pp": 1,
+  "fpr_limit_pct": 5,
+  "graphs": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+  ],
+  "historical_only": true,
+  "late": [
+    43,
+    49
+  ],
+  "mask_repeats": [
+    1,
+    10,
+    10,
+    10,
+    1
+  ],
+  "positive": "illicit",
+  "primary_models": {
+    "base": "LR",
+    "candidate": "XGBoost"
+  },
+  "queue_pct": 5,
+  "rule": "fpr5",
+  "scenarios": [
+    "S0",
+    "late",
+    "S4"
+  ],
+  "source_pr13": "run_af7a2f3c74d9",
+  "source_pr14": "run_5db947a63e35",
+  "source_pr7": "run_hw8e_zob",
+  "test": [
+    40,
+    49
+  ],
+  "train": [
+    1,
+    30
+  ],
+  "validation": [
+    31,
+    39
+  ]
+}
