@@ -1,0 +1,9 @@
+features,first,second,delta_hits,positive_steps,ties,negative_steps,min_drop_one,max_drop_one,last_two
+165,fixed39,lag1,82,4,2,1,40,83,69
+165,lag3,lag1,64,4,2,1,32,68,55
+165,queue39,lag1,84,4,3,0,42,84,69
+165,fixed42,queue42,18,2,5,0,6,18,18
+48,fixed39,lag1,90,5,1,1,49,91,69
+48,lag3,lag1,65,5,1,1,36,67,49
+48,queue39,lag1,84,5,1,1,48,85,61
+48,fixed42,queue42,57,3,4,0,22,57,50

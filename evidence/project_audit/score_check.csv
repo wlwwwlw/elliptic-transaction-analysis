@@ -1,0 +1,5 @@
+model,period,n,max_abs_error,changed
+LR,validation,8475,2.22044604925e-15,0
+LR,S0,11184,0,0
+XGBoost,validation,8475,0,0
+XGBoost,S0,11184,0,0

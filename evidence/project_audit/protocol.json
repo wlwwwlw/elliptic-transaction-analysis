@@ -1,0 +1,34 @@
+{
+  "early": [
+    40,
+    42
+  ],
+  "fpr_gap_pp": 1,
+  "fpr_max_pct": 5,
+  "late": [
+    43,
+    49
+  ],
+  "missing_outcomes": "unknown",
+  "qc05": "NOT_CHECKED",
+  "reference_commit": "54ffe55e81801acbeb6a36efb037827d5a7774d5",
+  "scope": {
+    "edges": true,
+    "raw": true,
+    "update": true
+  },
+  "test": [
+    40,
+    49
+  ],
+  "top_pct": 5,
+  "train": [
+    1,
+    30
+  ],
+  "updates": "diagnostic",
+  "validation": [
+    31,
+    39
+  ]
+}
