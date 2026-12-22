@@ -1,0 +1,13 @@
+﻿period,pool,n,model,k,hits,licit,unknown,unknown_pct
+S0,known,11184,LR,559,70,489,0,0
+S0,known,11184,XGBoost,559,380,179,0,0
+S0,all,46647,LR,559,3,82,474,84.7942754919
+S0,all,46647,XGBoost,559,221,1,337,60.2862254025
+early,known,4497,LR,224,61,163,0,0
+early,known,4497,XGBoost,224,224,0,0,0
+early,all,16963,LR,224,2,33,189,84.375
+early,all,16963,XGBoost,224,149,0,75,33.4821428571
+late,known,6687,LR,334,6,328,0,0
+late,known,6687,XGBoost,334,7,327,0,0
+late,all,29684,LR,334,1,52,281,84.1317365269
+late,all,29684,XGBoost,334,0,5,329,98.502994012

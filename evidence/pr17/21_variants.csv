@@ -1,0 +1,13 @@
+﻿rule,features,k,hits,licit,unknown
+known_period,18,334,7,327,0
+known_matched,18,331,7,324,0
+known_step,18,331,6,325,0
+flow_period,18,334,0,19,315
+known_period,48,334,23,311,0
+known_matched,48,331,21,310,0
+known_step,48,331,10,321,0
+flow_period,48,334,0,23,311
+known_period,165,334,7,327,0
+known_matched,165,331,7,324,0
+known_step,165,331,8,323,0
+flow_period,165,334,0,5,329
